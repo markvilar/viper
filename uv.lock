@@ -1541,15 +1541,15 @@ wheels = [
 
 [[package]]
 name = "pytorch-metric-learning"
-version = "3.0.2"
+version = "3.0.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
     { name = "torch" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/cf/96/84a70ae0b5c17afe41ab085ec0118cc215b97bb42d2babc6025b44944447/pytorch_metric_learning-3.0.2.tar.gz", hash = "sha256:295220283f71654d30cb5488ee27fbfb151941a705e7691150b68795d82ec7d9", size = 68549, upload-time = "2026-11-08T06:03:09.622Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/19/e6/ff67bf9d8de8ce59ba4bcb73627b837c8a1cf653e64591c4cce97b3f168b/pytorch_metric_learning-3.0.4.tar.gz", hash = "sha256:1c80e1b42f98790dc75f2fa20bf11e52f0f36235ec3be658d26f5f28ea91e98d", size = 70424, upload-time = "2026-11-21T20:52:47.759Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/25/d9/e0b84d94dcfa727e7e76a625e1d76fd03f46bd96297f8259cfa79139c27d/pytorch_metric_learning-3.0.2-py3-none-any.whl", hash = "sha256:cbb822f73b45462fa6e111507d0be085378418af703f654df45af44239dcd7f7", size = 116376, upload-time = "2026-11-08T06:03:08.005Z" },
+    { url = "https://files.pythonhosted.org/packages/0c/a5/aa3dd4fc1dd142f323286af75526ac968baf3da9d27f6dfd7aec7fa45a86/pytorch_metric_learning-3.0.4-py3-none-any.whl", hash = "sha256:f50aa0bf42703f603eb35b4d5f440f259569b60ff6434f96c461703bff31be31", size = 118721, upload-time = "2026-11-21T20:52:46.43Z" },
 ]
 
 [[package]]
